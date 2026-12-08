@@ -1,0 +1,123 @@
+{
+ "fps": 30,
+ "width": 1080,
+ "height": 1920,
+ "durationSec": 30.4,
+ "audio": "audio/mix.m4a",
+ "captions": true,
+ "accent": "#EBBA2C",
+ "scenes": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 4.7,
+   "bg": {
+    "src": "media/bg/s1-dolasan-film.jpg"
+   },
+   "kicker": "CLAUDE İLE VİDEO",
+   "kickerTone": "red",
+   "lines": [
+    "Herkes güzel",
+    "bir demo",
+    "gösterip bitiyor."
+   ],
+   "at": [
+    0,
+    1.0,
+    2.9
+   ],
+   "highlight": "demo",
+   "highlightAt": 3.2
+  },
+  {
+   "type": "screen",
+   "from": 4.7,
+   "to": 9.0,
+   "transition": "slide",
+   "bg": {
+    "src": "media/bg/s7-zaman-cetveli.jpg",
+    "move": "down"
+   },
+   "head": {
+    "kicker": "TEK DOSYA",
+    "lines": [
+     "Baştan sona",
+     "tek plan dosyası."
+    ],
+    "at": [
+     0.85,
+     1.9
+    ],
+    "highlight": "tek plan",
+    "highlightAt": 2.2
+   },
+   "kind": "image",
+   "src": "media/plan.png",
+   "aspect": 1.4545,
+   "label": "PLAN.JSON",
+   "focus": {
+    "x": 0.0,
+    "y": 0.5,
+    "w": 0.6,
+    "h": 0.42,
+    "at": 1.6
+   }
+  },
+  {
+   "type": "steps",
+   "from": 9.0,
+   "to": 21.8,
+   "transition": "fade",
+   "bg": {
+    "src": "media/bg/s4-uc-disli.jpg",
+    "scrim": "heavy"
+   },
+   "title": "Üç adım",
+   "items": [
+    "Sesini kaydet",
+    "Kelime kelime yazıya dök",
+    "Claude sahneleri çizsin"
+   ],
+   "at": [
+    1.3,
+    4.1,
+    8.0
+   ]
+  },
+  {
+   "type": "stat",
+   "from": 21.8,
+   "to": 26.4,
+   "transition": "zoom",
+   "bg": {
+    "src": "media/bg/s9-dusuk-vu.jpg",
+    "scrim": "heavy"
+   },
+   "value": -14,
+   "suffix": " LUFS",
+   "label": "Son kontrolde ses hedefi",
+   "source": "Bozuk kare, donmuş görüntü ve ses seviyesi ölçülür",
+   "stamp": {
+    "text": "TEMİZ",
+    "sub": "kontrol geçti",
+    "tone": "green",
+    "at": 3.0,
+    "x": 0.62,
+    "y": 0.6
+   }
+  },
+  {
+   "type": "verdict",
+   "from": 26.4,
+   "to": 30.4,
+   "transition": "fade",
+   "bg": {
+    "src": "media/bg/s10-projektor.jpg",
+    "scrim": "heavy"
+   },
+   "tone": "split",
+   "title": "Tutarsa yeşil, patlarsa kırmızı."
+  }
+ ],
+ "voice": "audio/voice.m4a"
+}

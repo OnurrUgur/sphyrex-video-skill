@@ -1,0 +1,22 @@
+{
+  "name": "sphyrex-video-template",
+  "private": true,
+  "version": "0.1.0",
+  "description": "JSON-driven Remotion template used by the sphyrex-video-skill",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit -p .",
+    "render": "remotion render src/index.ts Video out/video.mp4 --codec=h264 --crf=18",
+    "still": "remotion still src/index.ts Video out/still.png"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.539",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.539"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "typescript": "7.0.2"
+  }
+}
